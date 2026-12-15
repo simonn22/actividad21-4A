@@ -1,0 +1,38 @@
+site_name: Documentación Actividad 2.1 - IAW
+site_description: Documentación de despliegues estáticos en AWS (1B, 2B, 3B y 4B)
+site_author: Simón Jiménez
+site_url: https://simonn22.github.io/actividad21-4A/
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+nav:
+  - Inicio: index.md
+  - Ejercicio 1B: ejercicio1B.md
+  - Ejercicio 2B: ejercicio2B.md
+  - Ejercicio 3B: ejercicio3B.md
+  - Ejercicio 4B: ejercicio4B.md
